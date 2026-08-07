@@ -1,83 +1,120 @@
-# Polisetti Surya Sai Santosh
-Hyderabad, India — B.Tech (Computer Science, AI & ML)
+# Hi, I'm Polisetti Surya Sai Santosh 👋
 
-I build practical AI systems and full-stack applications — with a focus on large language models, Retrieval-Augmented Generation (RAG), and AI agents. I enjoy turning research ideas into reliable software and shipping end-to-end solutions that get real-world use. Currently open to AI / Full Stack internships, trainee roles, or junior developer positions.
+**AI & Full Stack Developer**
 
----
+📍 Hyderabad, Telangana, India
 
-## Core focus
-- Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI agents
-- Production-ready Python engineering and full-stack web development
-- Rapid prototyping, experimentation, and iterative product development
+I recently completed my B.Tech in Computer Science (Artificial Intelligence & Machine Learning). Over the past two years, I've focused on building AI and full-stack applications to strengthen my practical software development skills.
 
----
+I enjoy learning by building real-world projects and exploring how AI can solve everyday problems. My current interests include Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), conversational AI, and modern web development.
 
-## Skills
-- Machine learning & LLM engineering: model evaluation, prompt engineering, RAG design
-- AI systems: LangChain/LlamaIndex integrations, vector stores, embeddings
-- Full-stack development: API design, frontend engineering, deployment pipelines
-- Software engineering: testing, CI/CD, containerization, performance profile & optimization
-- Collaboration: design reviews, code reviews, documentation, cross-functional work
+I'm currently looking for **Internship**, **Trainee**, or **Junior AI / Full Stack Developer** opportunities.
 
 ---
 
-## Technologies
-Python • TypeScript • React • Next.js • Node.js • FastAPI • Flask • PyTorch • TensorFlow • Hugging Face • LangChain • LlamaIndex • PostgreSQL • Redis • Docker • Git • Linux • AWS
+# 💻 Tech Stack
+
+### Programming Languages
+- Python
+- JavaScript
+- TypeScript
+- HTML
+- CSS
+
+### Frontend
+- React
+- Vite
+
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+
+### Artificial Intelligence
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Google Gemini API
+- FAISS
+- Sentence Transformers
+
+### Databases
+- MongoDB
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
 
 ---
 
-## Featured projects
+# 🚀 Featured Projects
 
-1. Offline RAG
-   - A privacy-focused offline retrieval system for LLMs that indexes local documents and serves contextual embeddings without cloud dependency. Useful for secure, low-latency knowledge access.
-   - Repo: https://github.com/surya99510/offline-rag (replace with project link)
+## Offline RAG
 
-2. Luna AI
-   - An LLM-powered assistant platform with modular tools, agent orchestration, and multi-source retrieval to support knowledge-driven workflows.
-   - Repo: https://github.com/surya99510/luna-ai (replace with project link)
+A local Retrieval-Augmented Generation system that performs semantic document search using FAISS and Sentence Transformers while keeping documents completely offline.
 
-3. Astra AI Platform
-   - A platform-level project providing data pipelines, model serving endpoints, and an experiment tracking workflow for rapid model iteration and deployment.
-   - Repo: https://github.com/surya99510/astra-ai-platform (replace with project link)
-
-4. Visitor Management System (Coming Soon)
-   - A full-stack web app for secure visitor registration and analytics. Planned features: role-based access, audit logs, and offline-first support.
-   - Repo: (coming soon)
-
-(Each project above can include README links, demo screenshots, short deployment notes, and architecture diagrams — add these in their repos to make them stand out.)
+🔗 Repository  
+https://github.com/surya99510/offline-rag
 
 ---
 
-## How I work
-- Prefer small, testable iterations that provide measurable value.
-- Emphasize reproducibility: versioning data, fixing environments (Docker/requirements), and CI.
-- Focus on shipping maintainable code with clear APIs and robust tests.
+## Luna AI
+
+An AI-powered conversational assistant built with React, TypeScript, and Google Gemini API, focused on creating more natural and personality-driven conversations.
+
+🔗 Repository  
+https://github.com/surya99510/luna-ai
 
 ---
 
-## Availability
-Actively looking for: AI / Full Stack Internship, Trainee, or Junior Developer roles. Open to remote or Hyderabad-based opportunities.
+## Astra AI
 
-If you have a role or a project where I can contribute, I'd love to hear about it.
+An AI-powered astrology platform built using React, TypeScript, and Google Gemini API to deliver interactive and personalized astrology insights.
 
----
-
-## Contact
-- GitHub: https://github.com/surya99510
-- Email: your.email@example.com (replace with your preferred contact)
-- LinkedIn: https://www.linkedin.com/in/your-linkedin (replace with your LinkedIn)
+🔗 Repository  
+https://github.com/surya99510/astra
 
 ---
 
-## GitHub (optional live stats)
-Below are optional, minimal stats images you can enable to show activity and languages. They are small and unobtrusive — remove if you prefer no images.
+## Visitor Management System
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=surya99510&show_icons=true&count_private=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=surya99510&layout=compact&hide_border=true)
+A full-stack visitor management application built to manage visitor registration and records through a simple and responsive web interface.
 
 ---
 
-If you’d like, I can:
-- Add project-specific badges or live demos (kept minimal and professional),
-- Generate short one-line headlines for each project suitable for pinning,
-- Prepare a single-commit patch to add this README directly to your repository. Tell me which option you want next.
+# 📚 Currently Learning
+
+- Advanced Prompt Engineering
+- AI Application Development
+- RAG System Design
+- Modern Full Stack Development
+
+---
+
+# 🎯 Career Goal
+
+I'm looking for opportunities where I can contribute to real software projects, learn from experienced engineers, and continue growing as an AI and Full Stack Developer.
+
+---
+
+# 📫 Connect With Me
+
+📧 Email  
+psuryasai0santosh@gmail.com
+
+💻 GitHub  
+https://github.com/surya99510
+
+🔗 LinkedIn  
+https://www.linkedin.com/in/sruya-sai-santosh-polisetti-40a9a42b3
+
+🌐 Portfolio  
+https://surya99510.github.io
+
+---
+
+### Thanks for visiting my profile!
+
+If you find any of my projects interesting or have an opportunity where I could contribute, I'd be happy to connect.
