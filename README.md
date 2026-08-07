@@ -102,7 +102,7 @@ I'm looking for opportunities where I can contribute to real software projects, 
 # 📫 Connect With Me
 
 📧 Email  
-psuryasai0santosh@gmail.com
+psuryasaisantosh@gmail.com
 
 💻 GitHub  
 https://github.com/surya99510
